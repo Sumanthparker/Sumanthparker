@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Sumanth 👋
 
-<!--
-**Sumanthparker/Sumanthparker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Information Technology student at MLRIT, Hyderabad (Graduating June 2027).
 
-Here are some ideas to get you started:
+I enjoy building backend systems, solving algorithmic problems, and learning how large-scale software is designed and maintained.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+* Java
+* JavaScript
+* SQL
+* Python
+* Node.js
+* Express.js
+* React.js
+* PostgreSQL
+* Supabase
+* Git & GitHub
+
+## Current Focus
+
+* Data Structures & Algorithms
+* Backend Development
+* System Design Fundamentals
+* Competitive Programming
+
+## Projects
+
+### PrintNow
+
+Online document printing platform built using React.js, Node.js, PostgreSQL, and Supabase.
+
+Features:
+
+* JWT Authentication
+* PDF Uploads
+* Order Tracking
+* Pickup Verification
+
+## Coding Profiles
+
+* LeetCode: Sumanth_019
+* Codeforces: Sumanth_019
+
+## Currently Building
+
+Working towards building larger software projects and improving problem-solving skills through competitive programming.
